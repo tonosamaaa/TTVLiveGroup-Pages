@@ -1,0 +1,2 @@
+# TTVLiveGroup-Pages
+TTVLiveGroupのプライバシーポリシー公開用ページ
